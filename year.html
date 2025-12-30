@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year, Wifeyy ❤️</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      padding: 20px;
+    }
+    .lights {
+      position: fixed; inset:0; pointer-events:none; z-index:1;
+    }
+    .light {
+      position: absolute; width:8px; height:8px; background:#fff; border-radius:50%;
+      box-shadow: 0 0 15px #ffd700, 0 0 30px #ff69b4;
+      animation: twinkle 3.5s infinite ease-in-out;
+    }
+    @keyframes twinkle { 0%,100% {opacity:0.4; transform:scale(0.8);} 50% {opacity:1; transform:scale(1.4);} }
+    .light:nth-child(1) {top:15%; left:10%; animation-delay:0s;}
+    .light:nth-child(2) {top:25%; left:40%; animation-delay:0.7s;}
+    .light:nth-child(3) {top:35%; left:70%; animation-delay:1.2s;}
+    .light:nth-child(4) {top:50%; left:20%; animation-delay:0.4s;}
+    .light:nth-child(5) {top:65%; left:80%; animation-delay:1.8s;}
+    .light:nth-child(6) {top:80%; left:30%; animation-delay:2.3s;}
+    .light:nth-child(7) {top:90%; left:60%; animation-delay:1.5s;}
+    .container { position:relative; z-index:2; max-width:600px; }
+    h1 { font-size:3.8rem; color:#ff69b4; text-shadow:0 0 30px #ff1493, 0 0 60px #ff1493; margin-bottom:20px; animation:glow 2.5s infinite alternate; }
+    @keyframes glow { from {text-shadow:0 0 20px #ff69b4;} to {text-shadow:0 0 50px #ff69b4, 0 0 90px #ff1493;} }
+    h2 { font-size:2rem; margin:20px 0 40px; opacity:0.9; }
+    .btn {
+      display:inline-block; padding:18px 50px; font-size:1.5rem; font-weight:bold;
+      color:white; background:linear-gradient(45deg, #ff69b4, #ff1493); border:none; border-radius:50px;
+      text-decoration:none; box-shadow:0 10px 30px rgba(255,105,180,0.5); transition:all 0.3s; cursor:pointer;
+    }
+    .btn:hover { transform:scale(1.08); box-shadow:0 15px 40px rgba(255,20,147,0.7); }
+    .heart { font-size:7rem; animation:beat 1.6s infinite; margin:30px 0; }
+    @keyframes beat { 0%,100% {transform:scale(1);} 50% {transform:scale(1.2);} }
+    @media (max-width:600px) { h1 {font-size:3rem;} h2 {font-size:1.6rem;} .btn {padding:15px 40px; font-size:1.3rem;} }
+  </style>
+</head>
+<body>
+  <div class="lights">
+    <div class="light"></div><div class="light"></div><div class="light"></div>
+    <div class="light"></div><div class="light"></div><div class="light"></div><div class="light"></div>
+  </div>
+
+  <div class="container">
+    <div class="heart">💖</div>
+    <h1>Happy New Year, Wifeyy!</h1>
+    <h2>See Our Last Year Memories ❤️</h2>
+    <a href="memories.html" class="btn">Open Memories →</a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script>
+    setTimeout(() => { confetti({particleCount:120, spread:90, origin:{ y:0.6 }}); }, 800);
+  </script>
+</body>
+</html>
